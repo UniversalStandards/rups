@@ -42,18 +42,18 @@
  */
 package com.itextpdf.rups.view.contextmenu;
 
-import com.itextpdf.rups.view.itext.SyntaxHighlightedStreamPane;
+import com.itextpdf.rups.view.itext.StreamTextEditorPane;
 
 import java.awt.event.ActionEvent;
 
 public class SaveToPdfStreamJTextPaneAction extends AbstractRupsAction {
 
-    public SaveToPdfStreamJTextPaneAction(String name, SyntaxHighlightedStreamPane invoker) {
+    public SaveToPdfStreamJTextPaneAction(String name, StreamTextEditorPane invoker) {
         super(name, invoker);
     }
 
     public void actionPerformed(ActionEvent event) {
-        final SyntaxHighlightedStreamPane pane = (SyntaxHighlightedStreamPane) invoker;
+        final StreamTextEditorPane pane = (StreamTextEditorPane) invoker;
         pane.saveToTarget();
     }
 }
