@@ -42,7 +42,7 @@
  */
 package com.itextpdf.rups.view.contextmenu;
 
-import com.itextpdf.rups.view.itext.StreamTextEditorPane;
+import com.itextpdf.rups.view.itext.stream.StreamTextEditorPane;
 
 import java.awt.event.ActionEvent;
 
