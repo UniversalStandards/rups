@@ -158,12 +158,12 @@ public final class ProgressDialog extends JDialog implements IProgressDialog {
     }
 
     /**
-     * Displays an error dialog for the given exception.
+     * Displays an error dialog for the given throwable.
      *
-     * @param ex exception to display information about
+     * @param th throwable to display information about
      */
     @Override
-    public void showErrorDialog(Exception ex) {
-        ErrorDialogPane.showErrorDialog(this, ex);
+    public void showErrorDialog(Throwable th) {
+        ErrorDialogPane.showErrorDialog(this, th);
     }
 }

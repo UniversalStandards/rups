@@ -64,7 +64,7 @@ public final class NoopProgressDialog implements IProgressDialog {
     }
 
     @Override
-    public void showErrorDialog(Exception ex) {
+    public void showErrorDialog(Throwable th) {
         // noop
     }
 
