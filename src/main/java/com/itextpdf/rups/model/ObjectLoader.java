@@ -153,7 +153,7 @@ public final class ObjectLoader extends SwingWorker<Void, Void> {
         }
         try {
             eventListener.handleOpenDocument(this);
-            progress.setVisible(false);
+            SwingUtilities.invokeLater(() -> progress.setVisible(false));
         } catch (RuntimeException ex) {
             displayThrowable(ex);
         }
@@ -189,6 +189,6 @@ public final class ObjectLoader extends SwingWorker<Void, Void> {
     private void displayThrowable(Throwable th) {
         LoggerHelper.error(th.getLocalizedMessage(), th, getClass());
         progress.showErrorDialog(th);
-        progress.setVisible(false);
+        SwingUtilities.invokeLater(() -> progress.setVisible(false));
     }
 }
